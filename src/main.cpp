@@ -15,12 +15,12 @@ using Clock = std::chrono::steady_clock;
 static const int CAMERA_INDEX = 1;
 static const char* SERIAL_PORT = "COM8";
 
-static const bool ECHO_ARDUINO = true; // If you want msgs from Arduino to be printed to console = true.
+static const bool ECHO_ARDUINO = false; // If you want msgs from Arduino to be printed to console = true.
 
 // Constants
 static const int SERIAL_BAUD = 115200;
 static const std::array<int, NUM_SERVOS> SERVO_CHANNELS = {3, 5, 7};
-static const PidSettings INITIAL_PID = {0.6325f, 0.09f, 0.53f, 0.03f, 0.0f, 0.0f};
+static const PidSettings INITIAL_PID = {0.6325f, 0.1f, 0.53f, 0.03f, 0.0f, 0.0f};
 
 // Convert IK output (Vec3) to the format ServoLink::send expects
 static std::array<float, NUM_SERVOS> toServoCmd(const Vec3& a) {
